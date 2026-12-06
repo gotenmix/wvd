@@ -7,8 +7,8 @@ from urllib.request import urlopen, Request
 from urllib.error import URLError
 import subprocess
 import time
-from tkinter import ttk
-import tkinter as tk
+from tk_compat import ttk
+import tk_compat as tk
 import queue
 from utils import *
 

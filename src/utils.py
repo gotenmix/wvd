@@ -1,4 +1,4 @@
-import tkinter as tk  # script.py 通过 from utils import * 使用 tk.*
+import tk_compat as tk  # 用轻量兼容模块替代 tkinter, 兼容无 Tcl/Tk 的 Python 环境
 import json
 import os
 import copy

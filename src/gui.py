@@ -21,7 +21,7 @@ import threading
 import webbrowser
 from datetime import date, datetime
 
-import tkinter as tk
+import tk_compat as tk
 import webview
 
 from script import *
