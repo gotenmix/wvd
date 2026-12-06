@@ -3956,13 +3956,10 @@ def Factory():
                                     )
                                 continue
 
-                        for i in range(5):
-                            DeviceShell(f"input swipe 50 1200 850 1200 100")
-                        for i in range(2):
-                            DeviceShell(f"input swipe 850 1200 50 1200 100")
+                     
                         Sleep(1)
                         logger.info("下杆!")
-                        DeviceShell(f"input swipe 400 1200 450 1250 4000")
+                        DeviceShell(f"input swipe 400 1200 450 1250 3000")
                         t = time.time()
                         Sleep(10)
                         continue
